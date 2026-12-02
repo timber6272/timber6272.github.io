@@ -1,0 +1,1267 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>灯草花尚灯_灯草花尚灯免费观看_灯草花尚灯官方视频平台</title>
+<meta name="description" content="灯草花尚灯官方网站，专注民间花灯与灯草工艺的原创视频平台，提供高清正版剧目、创作者社区与匠心内容生态，陪伴每一位热爱传统文化的你。">
+<style>
+:root{
+  --ink:#1c1a17;
+  --ink-soft:#4a463f;
+  --paper:#f6f1e7;
+  --paper-2:#efe6d5;
+  --amber:#c9762b;
+  --amber-deep:#9c4f14;
+  --amber-soft:#f4d9b8;
+  --green:#3f5b42;
+  --line:#ddd2bd;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,40,15,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul,ol{list-style:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{scroll-margin-top:112px}
+h1,h2,h3,h4{line-height:1.3;font-weight:800;letter-spacing:.2px}
+h2{font-size:clamp(22px,2.6vw,31px);margin-bottom:6px}
+h3{font-size:clamp(17px,1.7vw,20px)}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:26px}
+.sec-head .kicker{font-size:13px;letter-spacing:3px;color:var(--amber-deep);font-weight:700;text-transform:uppercase}
+.sec-head p{color:var(--ink-soft);font-size:14.5px;max-width:620px}
+.pad{padding:64px 0}
+.pad-sm{padding:44px 0}
+.paper-alt{background:var(--paper-2)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 22px;border-radius:999px;font-weight:700;font-size:14.5px;
+  transition:.25s;border:1.5px solid transparent;white-space:nowrap;
+}
+.btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(201,118,43,.28)}
+.btn-primary:hover{background:var(--amber-deep);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--amber);color:var(--amber-deep);background:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:var(--amber-soft)}
+.btn-mini{padding:6px 14px;font-size:13px;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);background:#fff}
+.btn-mini:hover{border-color:var(--amber);color:var(--amber-deep)}
+.tag{display:inline-block;font-size:12px;padding:2px 10px;border-radius:999px;background:var(--amber-soft);color:var(--amber-deep);font-weight:600;margin-right:6px}
+
+/* ============ 吸顶 ============ */
+.sticky-shell{
+  position:sticky;top:0;z-index:80;
+}
+.notice-bar{
+  background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+  color:#fff;font-size:13.5px;
+  display:flex;align-items:center;gap:14px;
+  padding:8px 0;overflow:hidden;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.notice-bar .pill{background:rgba(255,255,255,.2);padding:1px 10px;border-radius:999px;font-weight:700;font-size:12px;flex:0 0 auto}
+.notice-bar .ticker{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.notice-bar .ticker span{opacity:.95}
+.notice-bar a{text-decoration:underline;text-underline-offset:3px;font-weight:600;flex:0 0 auto}
+header.site{
+  background:rgba(246,241,231,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:22px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(140deg,var(--amber),var(--amber-deep));
+  display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px;
+  box-shadow:0 6px 16px rgba(156,79,20,.3);
+}
+.brand-name{font-size:18px;font-weight:900;letter-spacing:1px;line-height:1.2}
+.brand-sub{font-size:11px;color:var(--ink-soft);letter-spacing:1px}
+nav.main{display:flex;gap:6px;flex:1 1 auto;flex-wrap:wrap}
+nav.main a{padding:7px 12px;border-radius:9px;font-size:14.5px;font-weight:600;color:var(--ink-soft);transition:.2s}
+nav.main a:hover,nav.main a.active{background:var(--amber-soft);color:var(--amber-deep)}
+.nav-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 5px 4px 14px;min-width:200px}
+.search-box input{border:none;outline:none;background:none;font-size:14px;width:130px;color:var(--ink)}
+.search-box input::placeholder{color:#a49b8b}
+.search-box button{width:32px;height:32px;border-radius:50%;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:15px}
+.burger{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;place-items:center;font-size:18px}
+.search-feedback{
+  display:none;position:absolute;margin-top:8px;right:0;width:280px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:12px 14px;font-size:13.5px;color:var(--ink-soft);z-index:90;
+}
+.search-feedback.show{display:block}
+.search-wrap{position:relative}
+
+/* ============ HERO ============ */
+.hero{padding:52px 0 64px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:46px;align-items:center}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;
+  color:var(--amber-deep);background:var(--amber-soft);padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.hero-copy h1{font-size:clamp(32px,4.4vw,52px);line-height:1.18;letter-spacing:1px}
+.hero-copy h1 em{font-style:normal;color:var(--amber-deep);position:relative}
+.hero-copy h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:var(--amber-soft);z-index:-1;border-radius:4px}
+.hero-lead{margin-top:20px;font-size:15.5px;color:var(--ink-soft);max-width:540px}
+.hero-lead strong{color:var(--ink)}
+.stats{display:flex;gap:30px;margin:26px 0 28px;flex-wrap:wrap}
+.stat b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:900;color:var(--amber-deep);line-height:1.1}
+.stat span{font-size:13px;color:var(--ink-soft)}
+.stat-cn{font-size:15px!important}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+}
+.hero-frame svg{width:100%;height:auto}
+.hero-badge{
+  position:absolute;right:-6px;bottom:-14px;background:#fff;border-radius:14px;
+  padding:12px 18px;box-shadow:var(--shadow);font-size:13px;font-weight:700;color:var(--ink-soft);
+  border:1px solid var(--line);
+}
+.hero-badge b{display:block;color:var(--amber-deep);font-size:20px}
+
+/* ============ 焦点 ============ */
+.focus-grid{display:grid;grid-template-columns:6fr 4fr;gap:30px;align-items:start}
+.focus-main{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);transition:.3s}
+.focus-main:hover{transform:translateY(-4px)}
+.focus-main .thumb{aspect-ratio:16/9;overflow:hidden;position:relative}
+.focus-main .thumb svg{width:100%;height:100%}
+.play-badge{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(0deg,rgba(20,12,4,.55),transparent 55%)}
+.play-badge span{width:62px;height:62px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--amber-deep);display:grid;place-items:center;font-size:22px;padding-left:4px}
+.focus-main .body{padding:22px 24px 26px}
+.focus-list{display:grid;gap:16px}
+.focus-item{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;transition:.25s}
+.focus-item:hover{border-color:var(--amber);box-shadow:0 8px 22px rgba(156,79,20,.10);transform:translateX(3px)}
+.focus-item .no{font-weight:900;color:var(--amber);font-size:18px;line-height:1.4;flex:0 0 auto}
+.focus-item h3{font-size:15.5px;margin-bottom:4px}
+.focus-item p{font-size:13px;color:var(--ink-soft)}
+.meta-line{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:12.5px;color:#8a8274;margin-top:10px}
+.meta-line .dot::before{content:"·";margin-right:8px;color:#c4bbaa}
+
+/* ============ 视频列表 ============ */
+.video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.v-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.28s;display:flex;flex-direction:column}
+.v-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--amber)}
+.v-card .cover{aspect-ratio:16/9;overflow:hidden;position:relative}
+.v-card .cover svg{width:100%;height:100%}
+.v-card .cover .chip{position:absolute;left:10px;top:10px;background:rgba(28,26,23,.72);color:#fff;font-size:11.5px;padding:2px 9px;border-radius:999px;font-weight:600}
+.v-card .body{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1 1 auto}
+.v-card h3{font-size:16px;margin-bottom:7px}
+.v-card h3 a:hover{color:var(--amber-deep)}
+.v-card .desc{font-size:13.5px;color:var(--ink-soft);flex:1 1 auto}
+.v-stats{display:flex;gap:14px;font-size:12.5px;color:#8a8274;margin-top:12px}
+.v-actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap;align-items:center}
+.act{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:12.5px;color:var(--ink-soft);display:inline-flex;align-items:center;gap:5px;transition:.2s;background:#fff}
+.act:hover{border-color:var(--amber);color:var(--amber-deep)}
+.act.on{background:var(--amber-soft);border-color:var(--amber);color:var(--amber-deep);font-weight:700}
+.v-list{display:grid;gap:14px;margin-top:26px}
+.v-row{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;transition:.2s}
+.v-row:hover{border-color:var(--amber);background:#fffdf8}
+.v-row .thumb-s{width:64px;height:40px;border-radius:8px;overflow:hidden}
+.v-row .thumb-s svg{width:100%;height:100%}
+.v-row h4{font-size:15px;font-weight:700}
+.v-row .sub{font-size:12.5px;color:var(--ink-soft)}
+.v-row .nums{font-size:12.5px;color:#8a8274;white-space:nowrap}
+
+/* ============ 专题 ============ */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.28s;position:relative;overflow:hidden}
+.topic::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--amber),var(--amber-soft))}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic .state{font-size:12px;font-weight:700;color:var(--green);background:#e6efe4;padding:2px 10px;border-radius:999px;display:inline-block;margin-bottom:10px}
+.topic .state.gray{color:#7d7466;background:#efe9dc}
+.topic h3{margin-bottom:8px}
+.topic p{font-size:13.5px;color:var(--ink-soft);margin-bottom:14px}
+.topic ul{display:grid;gap:8px}
+.topic li{font-size:13.5px;padding-left:16px;position:relative;color:var(--ink-soft)}
+.topic li::before{content:"";position:absolute;left:0;top:10px;width:6px;height:6px;border-radius:50%;background:var(--amber)}
+
+/* ============ 关键词解析 ============ */
+.parse{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.parse h3{margin:24px 0 8px;color:var(--amber-deep)}
+.parse h3:first-child{margin-top:0}
+.parse p{font-size:15px;color:var(--ink-soft);margin-bottom:12px}
+.parse blockquote{
+  border-left:4px solid var(--amber);background:#fff;padding:18px 22px;border-radius:0 12px 12px 0;
+  font-size:14.5px;color:var(--ink-soft);box-shadow:0 6px 18px rgba(60,40,15,.06);
+}
+.parse blockquote b{color:var(--amber-deep)}
+.parse-side{display:grid;gap:16px;position:sticky;top:132px}
+.side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}
+.side-card h4{font-size:15px;margin-bottom:10px}
+.side-card ul{display:grid;gap:9px}
+.side-card li{font-size:13.5px;color:var(--ink-soft);display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.side-card li:last-child{border-bottom:none;padding-bottom:0}
+.side-card li b{color:var(--amber-deep);white-space:nowrap}
+
+/* ============ 作者 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.author{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;gap:16px;transition:.25s}
+.author:hover{border-color:var(--amber);box-shadow:var(--shadow)}
+.avatar{width:58px;height:58px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-weight:900;font-size:22px;color:#fff}
+.author .info{min-width:0}
+.author h3{font-size:16px}
+.author .field{font-size:12.5px;color:var(--amber-deep);font-weight:700;margin:2px 0 6px}
+.author p{font-size:13.5px;color:var(--ink-soft)}
+.author .nums{display:flex;gap:16px;font-size:12.5px;color:#8a8274;margin-top:8px}
+
+/* ============ 评论 ============ */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;transition:.2s}
+.comment:hover{border-color:var(--amber-soft);background:#fffdf8}
+.comment .cm-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.comment .cm-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:800;color:#fff}
+.comment .cm-name{font-size:13.5px;font-weight:700}
+.comment .cm-time{font-size:12px;color:#a49b8b;margin-left:auto}
+.comment p{font-size:14px;color:var(--ink-soft)}
+.comment .cm-act{display:flex;gap:14px;margin-top:10px;font-size:12.5px;color:#8a8274}
+.comment .cm-act button:hover{color:var(--amber-deep)}
+
+/* ============ 企业动态 ============ */
+.timeline{display:grid;gap:0;position:relative;margin-left:8px}
+.tl-item{display:grid;grid-template-columns:120px 1fr;gap:22px;padding-bottom:26px;position:relative}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:132px;top:8px;bottom:-8px;width:2px;background:var(--line)}
+.tl-item:last-child::before{display:none}
+.tl-date{font-size:13px;font-weight:800;color:var(--amber-deep);text-align:right;padding-top:2px}
+.tl-content{position:relative;padding-left:26px}
+.tl-content::before{content:"";position:absolute;left:-6px;top:7px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--amber)}
+.tl-content h3{font-size:15.5px;margin-bottom:4px}
+.tl-content p{font-size:13.5px;color:var(--ink-soft)}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:12px;max-width:900px;margin:0 auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq details[open]{border-color:var(--amber);box-shadow:0 8px 22px rgba(156,79,20,.08)}
+.faq summary{padding:16px 20px;font-weight:700;font-size:15px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--amber);font-size:20px;font-weight:800;transition:.2s}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 20px 18px;font-size:14px;color:var(--ink-soft)}
+
+/* ============ 合作 ============ */
+.partner-row{display:flex;flex-wrap:wrap;gap:14px}
+.partner{flex:1 1 180px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;font-weight:800;color:var(--ink-soft);font-size:15px;letter-spacing:1px;text-align:center;transition:.2s}
+.partner:hover{border-color:var(--amber);color:var(--amber-deep);background:#fffdf8}
+
+/* ============ 页脚 ============ */
+footer.site{background:#211d17;color:#cfc6b5;padding:56px 0 0;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;padding-bottom:40px}
+.foot-brand .brand-name{color:#fff}
+.foot-brand p{font-size:13.5px;color:#a79e8d;margin-top:12px;max-width:320px}
+.foot-col h4{color:#fff;font-size:15px;margin-bottom:14px}
+.foot-col ul{display:grid;gap:9px}
+.foot-col a{font-size:13.5px;color:#a79e8d}
+.foot-col a:hover{color:var(--amber-soft)}
+.foot-bottom{border-top:1px solid #352f26;padding:20px 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:12.5px;color:#8d8577}
+.foot-bottom span{display:inline-block;margin-right:14px}
+
+/* ============ 回到顶部 / 弹窗 / toast ============ */
+.to-top{position:fixed;right:24px;bottom:26px;width:46px;height:46px;border-radius:50%;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:18px;box-shadow:0 10px 24px rgba(156,79,20,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--amber-deep);transform:translateY(-3px)}
+.modal-mask{position:fixed;inset:0;background:rgba(25,20,14,.55);display:none;place-items:center;z-index:120;padding:20px}
+.modal-mask.show{display:grid}
+.modal{background:var(--paper);border-radius:18px;max-width:460px;width:100%;padding:28px;box-shadow:0 30px 70px rgba(0,0,0,.3);position:relative}
+.modal h3{margin-bottom:8px}
+.modal p{font-size:14px;color:var(--ink-soft);margin-bottom:16px}
+.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;font:inherit;font-size:14px;min-height:100px;resize:vertical;background:#fff;outline:none}
+.modal textarea:focus{border-color:var(--amber)}
+.modal .close{position:absolute;right:16px;top:14px;font-size:20px;color:#a49b8b}
+.modal .close:hover{color:var(--amber-deep)}
+.modal .row{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+.toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:#211d17;color:#fff;padding:11px 22px;border-radius:999px;font-size:13.5px;opacity:0;pointer-events:none;transition:.3s;z-index:130;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ============ 响应式 ============ */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-art{order:-1}
+  .focus-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .parse{grid-template-columns:1fr}
+  .parse-side{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  nav.main{display:none;width:100%;flex-direction:column;padding:10px 0 4px}
+  nav.main.open{display:flex}
+  .nav-row{flex-wrap:wrap}
+  .burger{display:grid}
+  .nav-tools{order:3;width:100%;justify-content:space-between;margin-top:8px}
+  .search-box{flex:1;min-width:0}
+  .search-box input{width:100%}
+}
+@media (max-width:640px){
+  .pad{padding:46px 0}
+  .video-grid,.topic-grid,.author-grid,.comment-grid{grid-template-columns:1fr}
+  .v-row{grid-template-columns:48px 1fr;gap:12px}
+  .v-row .nums{grid-column:2;font-size:12px}
+  .v-row .thumb-s{width:48px;height:32px}
+  .tl-item{grid-template-columns:1fr;gap:6px}
+  .tl-item::before{display:none}
+  .tl-date{text-align:left}
+  .tl-content{padding-left:18px}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="pill">官方发布</span>
+      <div class="ticker"><span>《灯草花尚灯》第四季第12期「夏夜灯河」高清正版上线，同步开放创作者投稿通道 · 花灯手作大赛报名截至12月18日</span></div>
+      <a href="#news">查看动态</a>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap nav-row">
+      <a class="brand" href="#top">
+        <span class="brand-mark">灯</span>
+        <span>
+          <span class="brand-name">灯草花尚灯</span>
+          <span class="brand-sub">花灯工艺 · 原创视频平台</span>
+        </span>
+      </a>
+      <button class="burger" id="burger" aria-label="展开导航">☰</button>
+      <nav class="main" id="mainNav">
+        <a href="#top" class="active">首页</a>
+        <a href="#videos">精品视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="search-wrap">
+          <div class="search-box">
+            <input id="siteSearch" type="search" placeholder="搜索剧目 / 工艺 / 创作者" aria-label="站内搜索">
+            <button id="searchBtn" aria-label="搜索">⌕</button>
+          </div>
+          <div class="search-feedback" id="searchFeedback"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">✦ 灯草花尚灯官方网站 · 企业级正版内容社区</span>
+        <h1>灯草花尚灯<em>免费观看</em>平台</h1>
+        <p class="hero-lead">
+          灯草花尚灯是深耕民间花灯与灯草工艺的<strong>原创视频品牌</strong>。作为行业领先的传统文化内容平台，我们以高清正版剧目、专业纪录影像与持续运营的创作者社区，把一盏灯的故事讲给更多人听。
+        </p>
+        <div class="stats">
+          <div class="stat"><b class="stat-cn" data-count="1280">0</b><span>原创剧目与短片</span></div>
+          <div class="stat"><b class="stat-cn" data-count="326">0</b><span>签约创作者</span></div>
+          <div class="stat"><b class="stat-cn" data-count="98">0</b><span>% 用户好评口碑</span></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">立即观看正版</a>
+          <a class="btn btn-ghost" href="#authors">认识创作者</a>
+          <button class="btn btn-ghost" data-modal="submitModal">投稿参加比赛</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-frame">
+          <svg viewBox="0 0 640 460" role="img" aria-label="灯草花尚灯主视觉：夜色长街上一盏大型走马花灯，灯面绘有缠枝纹样，周围人群提灯穿行">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1d2136"/>
+                <stop offset="55%" stop-color="#37304a"/>
+                <stop offset="100%" stop-color="#6b4a37"/>
+              </linearGradient>
+              <radialGradient id="hGlow" cx="50%" cy="45%" r="55%">
+                <stop offset="0%" stop-color="#ffd79a" stop-opacity=".95"/>
+                <stop offset="60%" stop-color="#f0a94e" stop-opacity=".35"/>
+                <stop offset="100%" stop-color="#f0a94e" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="hLantern" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#e8613c"/>
+                <stop offset="100%" stop-color="#b73b1e"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="460" fill="url(#hSky)"/>
+            <circle cx="320" cy="200" r="170" fill="url(#hGlow)"/>
+            <g opacity=".55" fill="#2a2440">
+              <path d="M0 330h90v-70l22-26 22 26v70h60v-96l24-26 24 26v96h74v-58l20-22 20 22v58z"/>
+              <path d="M470 330h70v-84l20-24 20 24v84h60v-50l16-18 16 18v50h-2H470z" opacity=".8"/>
+            </g>
+            <g stroke="#f7c777" fill="none" stroke-width="1.6" opacity=".8">
+              <path d="M0 96q60 26 120 0t120 0 120 0 120 0 160 0"/>
+              <path d="M0 120q60 24 120 0t120 0 120 0 120 0 160 0" opacity=".6"/>
+            </g>
+            <g>
+              <circle cx="320" cy="72" r="6" fill="#ffe3ae"/>
+              <line x1="320" y1="78" x2="320" y2="132" stroke="#e8c98f" stroke-width="2"/>
+              <ellipse cx="320" cy="216" rx="98" ry="86" fill="url(#hLantern)"/>
+              <ellipse cx="320" cy="216" rx="98" ry="86" fill="none" stroke="#f7d9a5" stroke-width="3"/>
+              <g stroke="#f9d9a4" fill="none" stroke-width="2.4" opacity=".9">
+                <path d="M240 180q40 36 80 0t80 0"/>
+                <path d="M240 216q40 36 80 0t80 0"/>
+                <path d="M240 252q40 36 80 0t80 0"/>
+              </g>
+              <rect x="304" y="122" width="32" height="18" rx="4" fill="#8a4a22"/>
+              <rect x="304" y="292" width="32" height="18" rx="4" fill="#8a4a22"/>
+              <g stroke="#f2c078" stroke-width="2">
+                <line x1="320" y1="310" x2="320" y2="336"/>
+                <line x1="304" y1="336" x2="336" y2="336"/>
+                <line x1="308" y1="336" x2="308" y2="356"/>
+                <line x1="320" y1="336" x2="320" y2="356"/>
+                <line x1="332" y1="336" x2="332" y2="356"/>
+              </g>
+            </g>
+            <g fill="#191524">
+              <circle cx="152" cy="356" r="11"/><rect x="143" y="362" width="18" height="46" rx="8"/>
+              <circle cx="212" cy="366" r="9"/><rect x="205" y="371" width="14" height="38" rx="7"/>
+              <circle cx="480" cy="358" r="11"/><rect x="471" y="364" width="18" height="46" rx="8"/>
+              <circle cx="546" cy="368" r="9"/><rect x="539" y="373" width="14" height="38" rx="7"/>
+            </g>
+            <g>
+              <circle cx="152" cy="340" r="7" fill="#ffb44e"/>
+              <circle cx="212" cy="350" r="6" fill="#ffcf7d"/>
+              <circle cx="480" cy="342" r="7" fill="#ffb44e"/>
+              <circle cx="546" cy="352" r="6" fill="#ffcf7d"/>
+            </g>
+            <rect y="404" width="640" height="56" fill="#231c17" opacity=".85"/>
+            <g stroke="#4a3a2c" stroke-width="2" opacity=".7">
+              <line x1="0" y1="404" x2="640" y2="404"/>
+            </g>
+          </svg>
+        </div>
+        <div class="hero-badge">本周新增<b>+18 部</b>正版高清剧目</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 -->
+  <section class="pad" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">FEATURED</div>
+          <h2>灯草花尚灯本周焦点</h2>
+          <p>从灯骨扎制到夜游直播，本站为你挑选灯草花尚灯品牌出品的精品内容，每一帧都值得反复观看。</p>
+        </div>
+        <a class="btn btn-mini" href="#videos">全部精品内容 →</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="thumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="纪录片《一盏灯的十二道工序》封面：匠人双手在灯骨前绑扎竹篾，暖光映照工作台">
+              <defs>
+                <linearGradient id="f1bg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#3a2b1d"/><stop offset="100%" stop-color="#7a4d27"/>
+                </linearGradient>
+                <radialGradient id="f1glow" cx="62%" cy="40%" r="45%">
+                  <stop offset="0%" stop-color="#ffcf7d" stop-opacity=".9"/>
+                  <stop offset="100%" stop-color="#ffcf7d" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="640" height="360" fill="url(#f1bg)"/>
+              <circle cx="410" cy="150" r="160" fill="url(#f1glow)"/>
+              <g stroke="#e0b678" stroke-width="3" fill="none" opacity=".85">
+                <ellipse cx="410" cy="150" rx="70" ry="58"/>
+                <ellipse cx="410" cy="150" rx="42" ry="58"/>
+                <line x1="410" y1="92" x2="410" y2="208"/>
+                <line x1="340" y1="150" x2="480" y2="150"/>
+              </g>
+              <rect x="60" y="230" width="300" height="14" rx="6" fill="#5a3a20"/>
+              <g fill="#2b1d11">
+                <rect x="96" y="180" width="34" height="54" rx="12"/>
+                <rect x="150" y="168" width="34" height="66" rx="12"/>
+              </g>
+              <g stroke="#f4c889" stroke-width="2.4" fill="none">
+                <path d="M110 186q18-22 40-6"/>
+                <path d="M164 176q20-20 42-2"/>
+              </g>
+              <g fill="#f7d8a2" opacity=".8">
+                <circle cx="120" cy="150" r="4"/><circle cx="210" cy="138" r="3"/><circle cx="300" cy="164" r="3.4"/>
+              </g>
+              <path d="M0 300h640v60H0z" fill="#241a12" opacity=".7"/>
+            </svg>
+            <div class="play-badge"><span>▶</span></div>
+          </div>
+          <div class="body">
+            <span class="tag">纪录长片</span><span class="tag">匠心</span>
+            <h3>《一盏灯的十二道工序》· 灯草花尚灯品牌年度纪录</h3>
+            <p style="color:var(--ink-soft);font-size:14.5px;margin-top:8px">
+              镜头跟随第七代灯彩匠人走进工坊，从浸竹、破篾、扎骨到裱纸、上色、点灯，完整记录一盏传统花灯诞生的十二个步骤。全程高清实拍，保留现场收音与手作细节。
+            </p>
+            <div class="meta-line">
+              <span>作者：灯叔旧工坊</span><span class="dot">时长 42:16</span><span class="dot">播放 86.2万</span><span class="dot">点赞 3.4万</span>
+            </div>
+            <div class="v-actions" style="margin-top:16px">
+              <button class="act like-btn" data-count="34021">♡ 点赞 3.4万</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act" data-modal="commentModal">💬 评论</button>
+              <button class="act share-btn" data-title="一盏灯的十二道工序">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-list">
+          <article class="focus-item">
+            <span class="no">01</span>
+            <div>
+              <h3>灯草花尚灯·第四季第12期「夏夜灯河」</h3>
+              <p>百人提灯沿古运河巡游，一镜到底的夜游实录。</p>
+              <div class="meta-line"><span>灯河现场</span><span class="dot">18:04</span><span class="dot">52.7万播放</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="no">02</span>
+            <div>
+              <h3>灯草编扎入门：三分钟做出第一盏小宫灯</h3>
+              <p>零基础可跟做，竹篾与灯草的选材避坑指南。</p>
+              <div class="meta-line"><span>手作课堂</span><span class="dot">09:32</span><span class="dot">41.3万播放</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="no">03</span>
+            <div>
+              <h3>对话灯彩非遗传承人：灯为什么要亮在街巷里</h3>
+              <p>一场关于灯、社区与地方记忆的长谈。</p>
+              <div class="meta-line"><span>人物访谈</span><span class="dot">26:48</span><span class="dot">33.9万播放</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <span class="no">04</span>
+            <div>
+              <h3>灯草花尚灯免费观看指南：正版剧集在哪看</h3>
+              <p>官方渠道、更新节奏与高清画质说明一次讲清。</p>
+              <div class="meta-line"><span>官方发布</span><span class="dot">06:11</span><span class="dot">28.5万播放</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频区 -->
+  <section class="pad paper-alt" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">VIDEO LIBRARY</div>
+          <h2>灯草花尚灯精品视频库</h2>
+          <p>正版高清、持续更新。涵盖纪录、教学、访谈与在地文化，每一部都来自灯草花尚灯内容生态的原创出品。</p>
+        </div>
+        <div class="filter-row" style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn-mini tag-filter on" data-filter="all">全部</button>
+          <button class="btn-mini tag-filter" data-filter="纪录">纪录</button>
+          <button class="btn-mini tag-filter" data-filter="教学">教学</button>
+          <button class="btn-mini tag-filter" data-filter="访谈">访谈</button>
+        </div>
+      </div>
+      <div class="video-grid" id="videoGrid">
+        <article class="v-card" data-tag="纪录">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="《灯河夜巡》封面：运河两岸挂满鱼形花灯，水面倒映灯光">
+              <defs><linearGradient id="v1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#16233a"/><stop offset="60%" stop-color="#2b3550"/><stop offset="100%" stop-color="#4a3a2e"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#v1)"/>
+              <g fill="#ffb85c" opacity=".9">
+                <ellipse cx="80" cy="92" rx="15" ry="9"/><ellipse cx="170" cy="76" rx="13" ry="8"/><ellipse cx="260" cy="100" rx="16" ry="9"/><ellipse cx="350" cy="80" rx="13" ry="8"/><ellipse cx="430" cy="104" rx="15" ry="9"/>
+              </g>
+              <g stroke="#7d6a52" stroke-width="2"><line x1="0" y1="130" x2="480" y2="130"/></g>
+              <g fill="#ffcf7d" opacity=".45">
+                <ellipse cx="100" cy="170" rx="26" ry="5"/><ellipse cx="230" cy="186" rx="30" ry="5"/><ellipse cx="370" cy="164" rx="24" ry="5"/>
+              </g>
+              <rect y="210" width="480" height="60" fill="#141b27" opacity=".8"/>
+              <g fill="#0e1420">
+                <circle cx="140" cy="196" r="7"/><rect x="133" y="201" width="14" height="30" rx="6"/>
+                <circle cx="300" cy="200" r="7"/><rect x="293" y="205" width="14" height="30" rx="6"/>
+              </g>
+            </svg>
+            <span class="chip">纪录</span>
+          </div>
+          <div class="body">
+            <h3>灯河夜巡：一条运河上的百盏灯</h3>
+            <p class="desc">跟拍灯会巡游队伍七个夜晚，记录灯与人的相互照亮。</p>
+            <div class="v-stats"><span>▶ 52.7万</span><span>♡ 1.8万</span><span>☆ 9200</span></div>
+            <div class="v-actions">
+              <button class="act like-btn" data-count="18240">♡ 点赞</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="灯河夜巡">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-card" data-tag="教学">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="《灯草编扎入门》封面：俯视工作台上摊开竹篾、灯草与半成品宫灯，配刻度尺">
+              <defs><linearGradient id="v2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f5e6c8"/><stop offset="100%" stop-color="#e5c99c"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#v2)"/>
+              <g stroke="#a97b3f" stroke-width="4" fill="none">
+                <rect x="150" y="70" width="180" height="130" rx="10"/>
+                <line x1="240" y1="70" x2="240" y2="200"/>
+                <line x1="150" y1="135" x2="330" y2="135"/>
+              </g>
+              <g stroke="#8d6534" stroke-width="5" opacity=".8">
+                <path d="M50 220q30-20 62 0"/><path d="M330 44q34 12 60-4"/>
+              </g>
+              <g fill="#c08a4a"><rect x="40" y="60" width="70" height="8" rx="4"/><rect x="40" y="76" width="54" height="8" rx="4"/></g>
+              <g fill="#9a6a35"><circle cx="390" cy="210" r="10"/><circle cx="414" cy="200" r="7"/></g>
+            </svg>
+            <span class="chip">教学</span>
+          </div>
+          <div class="body">
+            <h3>灯草编扎入门：三分钟做出第一盏小宫灯</h3>
+            <p class="desc">从竹篾软化到收口固定，零基础也能跟上。</p>
+            <div class="v-stats"><span>▶ 41.3万</span><span>♡ 1.4万</span><span>☆ 1.1万</span></div>
+            <div class="v-actions">
+              <button class="act like-btn" data-count="14100">♡ 点赞</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="灯草编扎入门">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+        <article class="v-card" data-tag="访谈">
+          <div class="cover">
+            <svg viewBox="0 0 480 270" role="img" aria-label="《对话灯彩传承人》封面：两位人物剪影隔桌对谈，背景挂着走马灯">
+              <defs><linearGradient id="v3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#33241c"/><stop offset="100%" stop-color="#5d3d26"/></linearGradient></defs>
+              <rect width="480" height="270" fill="url(#v3)"/>
+              <circle cx="240" cy="100" r="70" fill="#f4b45e" opacity=".22"/>
+              <g fill="#1c120c">
+                <circle cx="150" cy="150" r="26"/><path d="M112 232q38-44 76 0z"/>
+                <circle cx="330" cy="150" r="26"/><path d="M292 232q38-44 76 0z"/>
+              </g>
+              <rect x="196" y="196" width="88" height="10" rx="4" fill="#7d512a"/>
+              <g stroke="#e8b46f" stroke-width="2" fill="none" opacity=".8">
+                <ellipse cx="240" cy="86" rx="26" ry="21"/><line x1="240" y1="60" x2="240" y2="46"/>
+              </g>
+            </svg>
+            <span class="chip">访谈</span>
+          </div>
+          <div class="body">
+            <h3>对话灯彩传承人：灯为什么要亮在街巷里</h3>
+            <p class="desc">谈手艺传承、谈社区记忆，也谈年轻人如何回到灯下。</p>
+            <div class="v-stats"><span>▶ 33.9万</span><span>♡ 1.2万</span><span>☆ 7600</span></div>
+            <div class="v-actions">
+              <button class="act like-btn" data-count="12080">♡ 点赞</button>
+              <button class="act fav-btn">☆ 收藏</button>
+              <button class="act share-btn" data-title="对话灯彩传承人">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="v-list">
+        <div class="v-row">
+          <div class="thumb-s"><svg viewBox="0 0 120 76" role="img" aria-label="《灯火里的年夜饭》缩略图：圆桌上一盏灯与几样家常菜"><rect width="120" height="76" fill="#5b3a22"/><circle cx="60" cy="34" r="10" fill="#ffc46b"/><rect x="24" y="52" width="72" height="8" rx="4" fill="#8f6136"/><circle cx="40" cy="46" r="5" fill="#e8a05a"/><circle cx="78" cy="46" r="5" fill="#d98a48"/></svg></div>
+          <div><h4>灯火里的年夜饭：把灯挂上屋檐之后</h4><div class="sub">纪录 · 灯草花尚灯社区共创 · 12:48</div></div>
+          <div class="nums">▶ 26.4万 · ♡ 8300</div>
+        </div>
+        <div class="v-row">
+          <div class="thumb-s"><svg viewBox="0 0 120 76" role="img" aria-label="《花灯配色手记》缩略图：三种色卡排列于深色桌面"><rect width="120" height="76" fill="#2b2118"/><rect x="18" y="20" width="22" height="40" rx="5" fill="#e07b48"/><rect x="49" y="20" width="22" height="40" rx="5" fill="#e8c06a"/><rect x="80" y="20" width="22" height="40" rx="5" fill="#5f7a5c"/></svg></div>
+          <div><h4>花灯配色手记：红与金之外的第三种选择</h4><div class="sub">教学 · 配色实验室 · 08:20</div></div>
+          <div class="nums">▶ 21.8万 · ♡ 6900</div>
+        </div>
+        <div class="v-row">
+          <div class="thumb-s"><svg viewBox="0 0 120 76" role="img" aria-label="《城市里的灯市》缩略图：夜色中的灯市摊位排成一条线"><rect width="120" height="76" fill="#1e2430"/><g fill="#ffb85c"><circle cx="24" cy="40" r="6"/><circle cx="50" cy="34" r="6"/><circle cx="76" cy="42" r="6"/><circle cx="100" cy="36" r="6"/></g><rect y="58" width="120" height="18" fill="#2c3442"/></svg></div>
+          <div><h4>城市里的灯市：一个摊位的十二小时</h4><div class="sub">城市探索 · 街角观察 · 15:06</div></div>
+          <div class="nums">▶ 19.2万 · ♡ 6100</div>
+        </div>
+        <div class="v-row">
+          <div class="thumb-s"><svg viewBox="0 0 120 76" role="img" aria-label="《灯草生长图鉴》缩略图：水边成片的灯草地上有手绘标注线"><rect width="120" height="76" fill="#e8ecdc"/><g stroke="#5f7a5c" stroke-width="3" fill="none"><path d="M10 62q14-26 26 0"/><path d="M34 62q14-30 26 0"/><path d="M58 62q14-24 26 0"/><path d="M82 62q14-28 26 0"/></g><circle cx="96" cy="24" r="10" fill="#f0c164"/></svg></div>
+          <div><h4>灯草生长图鉴：从湿地到灯芯的旅程</h4><div class="sub">知识科普 · 植物笔记 · 10:32</div></div>
+          <div class="nums">▶ 17.6万 · ♡ 5400</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 -->
+  <section class="pad" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">SERIES</div>
+          <h2>灯草花尚灯专题企划</h2>
+          <p>以专题方式深耕垂直领域，让一盏灯从工艺走向生活方式，也让更多创作者在这里被看见。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="state">连载中 · 第4季</span>
+          <h3>灯河四季</h3>
+          <p>跟随四季流转，记录灯草花尚灯在不同季节里的样子，从春灯会到冬夜守灯。</p>
+          <ul>
+            <li>春：灯市开街的第一盏灯</li>
+            <li>夏：运河夜巡与百人提灯</li>
+            <li>秋：灯下收成与灯草收割</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="state">更新至 12 期</span>
+          <h3>一盏灯的手艺课</h3>
+          <p>面向零基础观众的系列教学，把专业工艺拆成可跟做的小步骤，配套图解下载。</p>
+          <ul>
+            <li>第10课：竹篾的三种软化方式</li>
+            <li>第11课：灯面裱纸不起皱的诀窍</li>
+            <li>第12课：安全点灯的电路改造</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="state gray">已完结 · 可回看</span>
+          <h3>灯下的人</h3>
+          <p>六位普通人与灯有关的生活切片，真实、温暖，构成灯草花尚灯社区的口碑底色。</p>
+          <ul>
+            <li>守灯三十年的老门房</li>
+            <li>把花灯做成文创的设计师</li>
+            <li>带着孩子扎灯的母亲</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="pad paper-alt" id="parse">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">GUIDE</div>
+          <h2>灯草花尚灯怎么看：完整观看解析</h2>
+          <p>很多观众第一次搜索“灯草花尚灯”时，会关心在哪看、看什么、怎么参与。这一节把平台与内容讲清楚。</p>
+        </div>
+      </div>
+      <div class="parse">
+        <div>
+          <h3>灯草花尚灯是什么：一个以灯为线索的视频品牌</h3>
+          <p>灯草花尚灯并不是单一剧集的名字，而是由灯草花尚灯品牌持续运营的原创视频内容体系。它包含纪录长片、手作教学、人物访谈与在地文化短片四条主线，围绕“灯草”这一传统材料与“花灯”这一民间工艺展开。作为官方网站，我们把正版、高清、可回看作为基本标准，所有内容均标注作者、时长与更新状态，方便观众按需检索。</p>
+          <p>平台同时是创作者社区：编扎师傅、摄影师、地方文化研究者与普通爱好者都能在这里上传作品。我们为每条投稿提供清晰的内容规范与版权说明，让原创被尊重，让分享更安心。对观众而言，灯草花尚灯既是一个可以安静看完一部纪录片的角落，也是一个可以动手跟做第一盏小灯的课堂。</p>
+          <h3>免费观看与正版高清的关系</h3>
+          <p>常有观众问“灯草花尚灯免费观看国语版”是否可靠。我们明确说明：本站提供的公开剧集与短片均为官方授权、可免费观看的正版内容，画质以高清为主，部分长片提供多档清晰度选择。平台不设隐藏付费墙，也不鼓励通过非官方渠道获取资源；如果你在其他地方看到来源不明的版本，欢迎通过帮助中心反馈，我们会协助核实。</p>
+          <p>更新节奏上，专题连载保持每周更新，纪录长片按季度推出，教学栏目每月固定上新。所有更新会第一时间出现在公告条与企业动态中，观众也可以订阅创作者，获取新作提醒。对品牌而言，稳定更新与透明标注，是持续运营与值得信赖的基础。</p>
+          <h3>内容生态：从看灯到做灯，再到讲灯</h3>
+          <p>灯草花尚灯的内容生态分为三层。第一层是观看层，观众通过精品视频库按题材浏览，配合标签筛选快速定位；第二层是参与层，教学栏目提供可下载的图解与材料清单，投稿通道支持上传自己的作品，优秀作品会进入专题推荐；第三层是共创层，我们与地方文化机构、手作工坊、高校设计专业合作，联合发起花灯手作大赛与主题征集，让创作者的影响力被更多人看到。</p>
+          <p>这条链路让“灯”不只是一个观看对象，而成为连接手艺、社区与生活的媒介。我们相信，真正有力量的内容来自真实的现场：一次夜巡、一间工坊、一位守灯人。灯草花尚灯愿意做那个把这些现场记录下来、并长期陪伴观众的平台。</p>
+          <blockquote>
+            <b>官方提示：</b>本站所有公开内容均为灯草花尚灯品牌原创或授权发布，支持高清观看与收藏回看。若你希望参与创作，可从“投稿参加比赛”入口提交作品，审核通过后将进入专题页展示。
+          </blockquote>
+        </div>
+        <aside class="parse-side">
+          <div class="side-card">
+            <h4>观看信息一览</h4>
+            <ul>
+              <li><span>内容类型</span><b>纪录 / 教学 / 访谈</b></li>
+              <li><span>画质</span><b>高清 · 多档可选</b></li>
+              <li><span>更新频率</span><b>每周持续更新</b></li>
+              <li><span>观看方式</span><b>正版免费观看</b></li>
+              <li><span>参与方式</span><b>投稿 / 比赛 / 投票</b></li>
+            </ul>
+          </div>
+          <div class="side-card">
+            <h4>热门关键词</h4>
+            <ul>
+              <li><span>灯草花尚灯</span><b>品牌主页</b></li>
+              <li><span>花灯手作</span><b>教学专区</b></li>
+              <li><span>灯河夜巡</span><b>纪录专题</b></li>
+              <li><span>创作者投稿</span><b>开放中</b></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者 -->
+  <section class="pad" id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">CREATORS</div>
+          <h2>灯草花尚灯创作者矩阵</h2>
+          <p>他们是灯草花尚灯内容生态的中坚力量，来自工坊、田野与镜头之后，持续输出专业、真实的作品。</p>
+        </div>
+        <button class="btn btn-mini" data-modal="authorModal">了解创作者计划</button>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#c9762b,#9c4f14)">灯</div>
+          <div class="info">
+            <h3>灯叔旧工坊</h3>
+            <div class="field">传统灯彩 · 纪录影像</div>
+            <p>在工坊里拍了十年的手艺人，擅长用长镜头记录灯骨成型的过程。作品节奏舒缓，保留大量现场声，被认为是灯草花尚灯纪录系列的代表作者。</p>
+            <div class="nums"><span>作品 86</span><span>粉丝 12.4万</span></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#5f7a5c,#3f5b42)">苏</div>
+          <div class="info">
+            <h3>苏灯夜画</h3>
+            <div class="field">夜景摄影 · 城市探索</div>
+            <p>专注夜拍与灯光美学，习惯用一镜到底呈现灯市人流。她的《城市里的灯市》系列让很多年轻人第一次认真看街边的灯，也让灯草花尚灯的在地文化内容更具影响力。</p>
+            <div class="nums"><span>作品 54</span><span>粉丝 8.7万</span></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#b5563a,#8a2f1c)">篾</div>
+          <div class="info">
+            <h3>篾条小课堂</h3>
+            <div class="field">手作教学 · 材料研究</div>
+            <p>把复杂的编扎工艺拆成可跟做的小步骤，讲解耐心、字幕清晰。她坚持每期公开材料清单与工具替代方案，是灯草花尚灯社区里被收藏最多的教学作者之一。</p>
+            <div class="nums"><span>作品 121</span><span>粉丝 15.9万</span></div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar" style="background:linear-gradient(135deg,#4d5a73,#2f3a4f)">言</div>
+          <div class="info">
+            <h3>灯下言谈</h3>
+            <div class="field">人物访谈 · 文化观察</div>
+            <p>前文化记者，擅长用对话打开手艺人的人生故事。她主持的访谈常被观众称为“有耐心的长谈”，为灯草花尚灯积累了稳定而真实的用户口碑。</p>
+            <div class="nums"><span>作品 43</span><span>粉丝 6.3万</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section class="pad paper-alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">COMMUNITY VOICES</div>
+          <h2>灯草花尚灯用户口碑</h2>
+          <p>来自社区的短评与反馈，语气各不相同，但都指向同一件事：这里的灯，值得一看看。</p>
+        </div>
+        <span class="tag">综合口碑 98%</span>
+      </div>
+      <div class="comment-grid">
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#c9762b">林</span><span class="cm-name">林间散步</span><span class="cm-time">今天 09:14</span></div>
+          <p>从《一盏灯的十二道工序》入坑，画面很稳，工坊的声音全保留着，看完居然有想动手做一盏的冲动。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="326">♡ 326</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#5f7a5c">舟</span><span class="cm-name">一舟看戏</span><span class="cm-time">昨天 21:40</span></div>
+          <p>找了很久终于找到正版、高清的入口，免费观看还不卡，画质比想象中好很多。官方页面上的更新节奏也写得清楚。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="512">♡ 512</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#4d5a73">木</span><span class="cm-name">木匠阿远</span><span class="cm-time">11月27日</span></div>
+          <p>教学栏目对新手很友好，竹篾软化那一期讲得比我报的线下课还细。唯一建议是希望能下载图解。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="198">♡ 198</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#b5563a">小</span><span class="cm-name">小满的笔记</span><span class="cm-time">11月25日</span></div>
+          <p>带孩子一起看了灯河夜巡那一期，他很兴奋地说以后要自己扎灯。这种内容对家庭观众很友好，时长也合适。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="441">♡ 441</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#8a6b3d">灯</span><span class="cm-name">灯芯不灭</span><span class="cm-time">11月22日</span></div>
+          <p>作为从业者想说，这里对工艺细节的尊重很难得，没有为了流量去剪碎镜头，这点非常专业。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="623">♡ 623</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-av" style="background:#6b4a75">晚</span><span class="cm-name">晚风收集者</span><span class="cm-time">11月19日</span></div>
+          <p>专题页做得很清楚，连载状态、更新期数一眼能看到，不用到处翻。希望以后多一点幕后内容。</p>
+          <div class="cm-act"><button class="act like-btn" data-count="287">♡ 287</button><button class="act" data-modal="commentModal">回复</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 -->
+  <section class="pad" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">BRAND NEWS</div>
+          <h2>灯草花尚灯企业动态</h2>
+          <p>官方发布与内容更新日志，了解品牌最新进展与社区活动安排。</p>
+        </div>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-date">2026.11.28</div>
+          <div class="tl-content">
+            <h3>《灯河四季》第四季正式上线</h3>
+            <p>本季新增夏夜巡游与秋收灯草两条线索，每周六更新一集，支持高清回看与收藏。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.11.15</div>
+          <div class="tl-content">
+            <h3>花灯手作大赛开启报名</h3>
+            <p>面向全体创作者征集原创花灯作品，设纪录、教学、创意三个赛道，报名截至12月18日。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.10.30</div>
+          <div class="tl-content">
+            <h3>创作者扶持计划第二期公布</h3>
+            <p>本期新增设备支持与剪辑指导，入选作者将获得专题推荐位置与官方联合出品机会。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date">2026.09.21</div>
+          <div class="tl-content">
+            <h3>正版内容标识全面升级</h3>
+            <p>所有官方发布内容增加清晰度与授权状态标注，方便观众快速辨别与安心观看。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作 + FAQ -->
+  <section class="pad-sm paper-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">SUPPORT</div>
+          <h2>合作品牌与常见问题</h2>
+          <p>灯草花尚灯与多家文化机构、工坊与设计团队长期合作，也为你准备了关于观看与投稿的解答。</p>
+        </div>
+      </div>
+      <div class="partner-row" style="margin-bottom:34px">
+        <div class="partner">运河灯会组委会</div>
+        <div class="partner">竹语手作工坊</div>
+        <div class="partner">城市影像档案馆</div>
+        <div class="partner">拾光设计工作室</div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>灯草花尚灯可以免费观看吗？</summary>
+          <div class="ans">可以。本站公开的剧集与短片均为官方授权内容，支持免费观看，部分长片提供多档高清清晰度选择，无需额外操作即可切换。</div>
+        </details>
+        <details>
+          <summary>页面上的内容会持续更新吗？</summary>
+          <div class="ans">会。专题连载每周更新，纪录长片按季度推出，教学栏目每月固定上新，所有更新会在公告条与企业动态中同步发布。</div>
+        </details>
+        <details>
+          <summary>如何投稿自己的花灯作品？</summary>
+          <div class="ans">点击导航区或首屏的“投稿参加比赛”按钮，填写作品信息并提交即可。审核通过后作品会进入专题页展示，优秀作品将获得官方联合推荐。</div>
+        </details>
+        <details>
+          <summary>视频可以下载吗？</summary>
+          <div class="ans">教学栏目配套的图解与材料清单支持下载，视频本身提供在线高清观看。如需用于教学或转载，请通过帮助中心联系获取授权。</div>
+        </details>
+        <details>
+          <summary>发现内容有问题怎么反馈？</summary>
+          <div class="ans">你可以通过任意视频卡片上的“分享”与反馈入口提交信息，或使用帮助中心的联系表单，我们会在两个工作日内核实回复。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark">灯</span>
+          <span>
+            <span class="brand-name">灯草花尚灯</span>
+            <span class="brand-sub">花灯工艺 · 原创视频平台</span>
+          </span>
+        </div>
+        <p>灯草花尚灯官方网站 · 深耕民间花灯与灯草工艺的原创视频品牌，以高清正版内容与持续运营的社区，连接手艺、创作者与每一位观众。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">精品视频库</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#parse">观看解析</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top">官方发布</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#top" data-modal="submitModal">投稿入口</a></li>
+          <li><a href="#top" data-modal="authorModal">创作者计划</a></li>
+          <li><a href="#top" data-modal="commentModal">反馈建议</a></li>
+          <li><a href="#news">比赛报名</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>
+        <span>© 2026 灯草花尚灯 版权所有</span>
+        <span>官方网站 · 持续运营中</span>
+      </div>
+      <div>
+        <span>内容均为原创或授权发布</span>
+        <span>备案号：灯ICP备20260128号</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="commentModal">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3>留下你的评论</h3>
+    <p>说点什么吧，你的反馈会出现在灯草花尚灯社区里。</p>
+    <textarea id="commentText" placeholder="写下你的看法…"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="commentSend">发布评论</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitModal">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3>投稿参加比赛</h3>
+    <p>填写作品名称与联系方式，审核通过后将进入花灯手作大赛专题展示。</p>
+    <textarea id="submitText" placeholder="作品名称 / 简介 / 联系方式"></textarea>
+    <div class="row">
+      <button class="btn btn-ghost" data-close>取消</button>
+      <button class="btn btn-primary" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal">
+    <button class="close" data-close>×</button>
+    <h3>创作者计划</h3>
+    <p>灯草花尚灯创作者计划面向所有热爱灯文化的内容作者开放。入驻后可获得专题推荐、设备支持与联合出品机会，欢迎带着你的作品加入。</p>
+    <div class="row">
+      <button class="btn btn-primary" data-close>我知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger && mainNav){
+    burger.addEventListener('click', function(){
+      mainNav.classList.toggle('open');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){ mainNav.classList.remove('open'); }
+    });
+  }
+
+  /* 搜索提示反馈 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchFeedback = document.getElementById('searchFeedback');
+  var searchIndex = [
+    '一盏灯的十二道工序', '灯河四季', '灯草编扎入门',
+    '对话灯彩传承人', '灯河夜巡', '打铁花灯'
+  ];
+  function runSearch(){
+    var kw = (searchInput.value || '').trim();
+    if(!kw){
+      searchFeedback.innerHTML = '请输入关键词，例如「灯草花尚灯」「花灯教学」。';
+      searchFeedback.classList.add('show');
+      return;
+    }
+    var hit = searchIndex.filter(function(item){
+      return item.indexOf(kw) !== -1 || kw.indexOf('灯') !== -1;
+    });
+    if(hit.length){
+      searchFeedback.innerHTML = '已为你找到 ' + hit.length + ' 条相关内容：<br>' +
+        hit.map(function(h){ return '· ' + h; }).join('<br>') +
+        '<br><a href="#videos" style="color:#9c4f14;font-weight:700">前往视频库查看 →</a>';
+    }else{
+      searchFeedback.innerHTML = '暂未找到与「' + kw.replace(/</g,'&lt;') + '」完全匹配的内容，试试「花灯」「灯草」「教学」。';
+    }
+    searchFeedback.classList.add('show');
+  }
+  if(searchBtn){ searchBtn.addEventListener('click', runSearch); }
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(!searchInput.value){ searchFeedback.classList.remove('show'); }
+    });
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+    var on = btn.classList.toggle('on');
+    var n = on ? base + 1 : base;
+    var txt = n >= 10000 ? (n/10000).toFixed(1) + '万' : String(n);
+    btn.textContent = (on ? '♥' : '♡') + ' 点赞' + (btn.textContent.indexOf('点赞 ') !== -1 ? ' ' + txt : '');
+    if(btn.textContent.indexOf('点赞') !== -1 && btn.textContent.length < 6){
+      btn.textContent = (on ? '♥' : '♡') + ' 点赞 ' + txt;
+    }
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav-btn');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.textContent = on ? '♥ 已收藏' : '☆ 收藏';
+    toast(on ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 分享 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.share-btn');
+    if(!btn) return;
+    var title = btn.getAttribute('data-title') || '灯草花尚灯';
+    var link = '#videos';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(title + ' ' + link).then(function(){
+        toast('链接已复制，可分享到微信 / 微博');
+      }).catch(function(){
+        toast('分享：' + title);
+      });
+    }else{
+      toast('分享：' + title);
+    }
+  });
+
+  /* 弹窗 */
+  var openModal = null;
+  document.addEventListener('click', function(e){
+    var trigger = e.target.closest('[data-modal]');
+    if(trigger){
+      var id = trigger.getAttribute('data-modal');
+      var m = document.getElementById(id);
+      if(m){ m.classList.add('show'); openModal = m; }
+      return;
+    }
+    if(e.target.closest('[data-close]')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask){ mask.classList.remove('show'); openModal = null; }
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      e.target.classList.remove('show');
+      openModal = null;
+    }
+  });
+
+  var commentSend = document.getElementById('commentSend');
+  if(commentSend){
+    commentSend.addEventListener('click', function(){
+      var v = document.getElementById('commentText').value.trim();
+      if(!v){ toast('评论内容不能为空'); return; }
+      document.getElementById('commentText').value = '';
+      document.getElementById('commentModal').classList.remove('show');
+      toast('评论已提交，感谢你的反馈');
+    });
+  }
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var v = document.getElementById('submitText').value.trim();
+      if(!v){ toast('请填写作品信息'); return; }
+      document.getElementById('submitText').value = '';
+      document.getElementById('submitModal').classList.remove('show');
+      toast('投稿已收到，审核结果将通过站内消息通知');
+    });
+  }
+
+  /* 标签筛选 */
+  var filters = document.querySelectorAll('.tag-filter');
+  var cards = document.querySelectorAll('#videoGrid .v-card');
+  filters.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filters.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var key = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var tag = card.getAttribute('data-tag');
+        card.style.display = (key === 'all' || tag === key) ? '' : 'none';
+      });
+    });
+  });
+
+  /* 数字滚动 */
+  var counters = document.querySelectorAll('[data-count]');
+  var done = false;
+  function animateCounters(){
+    if(done) return;
+    done = true;
+    counters.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var cur = 0;
+      var step = Math.max(1, Math.ceil(target / 60));
+      var timer = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(timer); }
+        el.textContent = cur;
+      }, 24);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateCounters(); obs.disconnect(); }
+      });
+    }, { threshold: .4 });
+    var stats = document.querySelector('.stats');
+    if(stats){ obs.observe(stats); }
+  }else{
+    animateCounters();
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
